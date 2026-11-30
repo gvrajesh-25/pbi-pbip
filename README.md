@@ -1,4 +1,4 @@
-# Power BI Version Control with PBIP & Azure Repos
+# Power BI Version Control with PBIP & Azure DevOps
 
 A guide for implementing professional version control for Power BI projects using the **Power BI Project (PBIP)** format, **Azure Repos** (Git), and **Microsoft Fabric Deployment Pipelines**.
 
